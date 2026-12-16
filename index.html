@@ -101,7 +101,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 
 // ---- guardado: compartido (db) si hay sesión, si no localStorage
 function local(){try{const r=localStorage.getItem(KEY);return r?JSON.parse(r):null}catch(e){return null}}
-const API=https:'//d69-ventas.marccabezaccc.workers.dev/';
+const API='https://d69-ventas.marccabezaccc.workers.dev';
 let dirty=false,pin='';
 {const l=local();if(l&&l.cats)data=l}
 function save(){data.ts=Date.now();dirty=true;try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}}
